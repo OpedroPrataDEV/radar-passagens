@@ -1,6 +1,6 @@
 {
  "versao": 2,
- "atualizado_em": "2026-12-21T20:07:53+00:00",
+ "atualizado_em": "2026-12-22T17:54:24+00:00",
  "fontes": [
   "buser"
  ],
@@ -19,63 +19,18 @@
    "viagens": [
     {
      "fonte": "buser",
-     "data": "2026-12-21",
-     "hora": "19:20",
-     "preco": 62.9,
-     "vagas": null,
-     "empresa": "Buser",
-     "link": "https://www.buser.com.br/onibus/niteroi-rj/cabo-frio-rj?ida=2026-12-21"
-    },
-    {
-     "fonte": "buser",
-     "data": "2026-12-21",
-     "hora": "20:00",
-     "preco": 62.9,
-     "vagas": null,
-     "empresa": "Buser",
-     "link": "https://www.buser.com.br/onibus/niteroi-rj/cabo-frio-rj?ida=2026-12-21"
-    },
-    {
-     "fonte": "buser",
-     "data": "2026-12-22",
-     "hora": "07:20",
-     "preco": 67.9,
-     "vagas": 10,
-     "empresa": "Buser",
-     "link": "https://www.buser.com.br/onibus/niteroi-rj/cabo-frio-rj?ida=2026-12-22"
-    },
-    {
-     "fonte": "buser",
-     "data": "2026-12-22",
-     "hora": "08:50",
-     "preco": 64.9,
-     "vagas": null,
-     "empresa": "Buser",
-     "link": "https://www.buser.com.br/onibus/niteroi-rj/cabo-frio-rj?ida=2026-12-22"
-    },
-    {
-     "fonte": "buser",
      "data": "2026-12-22",
      "hora": "20:00",
-     "preco": 83.9,
-     "vagas": 11,
+     "preco": 86.9,
+     "vagas": 5,
      "empresa": "Buser",
      "link": "https://www.buser.com.br/onibus/niteroi-rj/cabo-frio-rj?ida=2026-12-22"
-    },
-    {
-     "fonte": "buser",
-     "data": "2026-12-23",
-     "hora": "20:00",
-     "preco": 105.9,
-     "vagas": 2,
-     "empresa": "Buser",
-     "link": "https://www.buser.com.br/onibus/niteroi-rj/cabo-frio-rj?ida=2026-12-23"
     },
     {
      "fonte": "buser",
      "data": "2026-12-25",
      "hora": "07:20",
-     "preco": 42.9,
+     "preco": 48.9,
      "vagas": null,
      "empresa": "Buser",
      "link": "https://www.buser.com.br/onibus/niteroi-rj/cabo-frio-rj?ida=2026-12-25"
@@ -84,17 +39,8 @@
      "fonte": "buser",
      "data": "2026-12-25",
      "hora": "10:20",
-     "preco": 42.9,
-     "vagas": null,
-     "empresa": "Buser",
-     "link": "https://www.buser.com.br/onibus/niteroi-rj/cabo-frio-rj?ida=2026-12-25"
-    },
-    {
-     "fonte": "buser",
-     "data": "2026-12-25",
-     "hora": "19:20",
-     "preco": 64.9,
-     "vagas": null,
+     "preco": 48.9,
+     "vagas": 9,
      "empresa": "Buser",
      "link": "https://www.buser.com.br/onibus/niteroi-rj/cabo-frio-rj?ida=2026-12-25"
     },
@@ -111,8 +57,8 @@
      "fonte": "buser",
      "data": "2026-12-26",
      "hora": "19:20",
-     "preco": 78.9,
-     "vagas": null,
+     "preco": 71.9,
+     "vagas": 4,
      "empresa": "Buser",
      "link": "https://www.buser.com.br/onibus/niteroi-rj/cabo-frio-rj?ida=2026-12-26"
     },
@@ -129,7 +75,7 @@
      "fonte": "buser",
      "data": "2026-12-27",
      "hora": "07:20",
-     "preco": 84.9,
+     "preco": 93.9,
      "vagas": null,
      "empresa": "Buser",
      "link": "https://www.buser.com.br/onibus/niteroi-rj/cabo-frio-rj?ida=2026-12-27"
@@ -148,7 +94,7 @@
      "data": "2026-12-27",
      "hora": "20:00",
      "preco": 79.9,
-     "vagas": 10,
+     "vagas": 9,
      "empresa": "Buser",
      "link": "https://www.buser.com.br/onibus/niteroi-rj/cabo-frio-rj?ida=2026-12-27"
     },
@@ -156,7 +102,7 @@
      "fonte": "buser",
      "data": "2026-12-28",
      "hora": "07:20",
-     "preco": 108.9,
+     "preco": 105.9,
      "vagas": null,
      "empresa": "Buser",
      "link": "https://www.buser.com.br/onibus/niteroi-rj/cabo-frio-rj?ida=2026-12-28"
@@ -166,7 +112,7 @@
      "data": "2026-12-28",
      "hora": "19:20",
      "preco": 93.9,
-     "vagas": 11,
+     "vagas": 10,
      "empresa": "Buser",
      "link": "https://www.buser.com.br/onibus/niteroi-rj/cabo-frio-rj?ida=2026-12-28"
     },
@@ -184,7 +130,7 @@
      "data": "2026-12-29",
      "hora": "07:20",
      "preco": 125.9,
-     "vagas": null,
+     "vagas": 11,
      "empresa": "Buser",
      "link": "https://www.buser.com.br/onibus/niteroi-rj/cabo-frio-rj?ida=2026-12-29"
     },
@@ -199,15 +145,6 @@
     },
     {
      "fonte": "buser",
-     "data": "2026-12-30",
-     "hora": "07:20",
-     "preco": 130.9,
-     "vagas": 1,
-     "empresa": "Buser",
-     "link": "https://www.buser.com.br/onibus/niteroi-rj/cabo-frio-rj?ida=2026-12-30"
-    },
-    {
-     "fonte": "buser",
      "data": "2026-12-31",
      "hora": "07:20",
      "preco": 113.9,
@@ -220,7 +157,7 @@
      "data": "2026-12-31",
      "hora": "10:20",
      "preco": 113.9,
-     "vagas": 10,
+     "vagas": 9,
      "empresa": "Buser",
      "link": "https://www.buser.com.br/onibus/niteroi-rj/cabo-frio-rj?ida=2026-12-31"
     },
@@ -228,7 +165,7 @@
      "fonte": "buser",
      "data": "2026-12-31",
      "hora": "19:20",
-     "preco": 71.9,
+     "preco": 73.9,
      "vagas": null,
      "empresa": "Buser",
      "link": "https://www.buser.com.br/onibus/niteroi-rj/cabo-frio-rj?ida=2026-12-31"
@@ -255,8 +192,8 @@
      "fonte": "buser",
      "data": "2027-01-01",
      "hora": "19:20",
-     "preco": 41.9,
-     "vagas": 4,
+     "preco": 45.9,
+     "vagas": null,
      "empresa": "Buser",
      "link": "https://www.buser.com.br/onibus/niteroi-rj/cabo-frio-rj?ida=2027-01-01"
     },
@@ -264,8 +201,8 @@
      "fonte": "buser",
      "data": "2027-01-02",
      "hora": "07:20",
-     "preco": 67.9,
-     "vagas": 4,
+     "preco": 74.9,
+     "vagas": null,
      "empresa": "Buser",
      "link": "https://www.buser.com.br/onibus/niteroi-rj/cabo-frio-rj?ida=2027-01-02"
     },
@@ -273,8 +210,8 @@
      "fonte": "buser",
      "data": "2027-01-02",
      "hora": "10:20",
-     "preco": 67.9,
-     "vagas": 4,
+     "preco": 74.9,
+     "vagas": null,
      "empresa": "Buser",
      "link": "https://www.buser.com.br/onibus/niteroi-rj/cabo-frio-rj?ida=2027-01-02"
     },
@@ -291,8 +228,8 @@
      "fonte": "buser",
      "data": "2027-01-02",
      "hora": "20:00",
-     "preco": 48.9,
-     "vagas": null,
+     "preco": 43.9,
+     "vagas": 4,
      "empresa": "Buser",
      "link": "https://www.buser.com.br/onibus/niteroi-rj/cabo-frio-rj?ida=2027-01-02"
     },
@@ -309,8 +246,8 @@
      "fonte": "buser",
      "data": "2027-01-03",
      "hora": "19:20",
-     "preco": 43.9,
-     "vagas": 2,
+     "preco": 48.9,
+     "vagas": null,
      "empresa": "Buser",
      "link": "https://www.buser.com.br/onibus/niteroi-rj/cabo-frio-rj?ida=2027-01-03"
     },
@@ -318,8 +255,8 @@
      "fonte": "buser",
      "data": "2027-01-03",
      "hora": "20:00",
-     "preco": 43.9,
-     "vagas": 3,
+     "preco": 48.9,
+     "vagas": null,
      "empresa": "Buser",
      "link": "https://www.buser.com.br/onibus/niteroi-rj/cabo-frio-rj?ida=2027-01-03"
     },
@@ -327,7 +264,7 @@
      "fonte": "buser",
      "data": "2027-01-04",
      "hora": "07:20",
-     "preco": 75.9,
+     "preco": 74.9,
      "vagas": null,
      "empresa": "Buser",
      "link": "https://www.buser.com.br/onibus/niteroi-rj/cabo-frio-rj?ida=2027-01-04"
@@ -336,7 +273,7 @@
      "fonte": "buser",
      "data": "2027-01-04",
      "hora": "10:20",
-     "preco": 75.9,
+     "preco": 74.9,
      "vagas": null,
      "empresa": "Buser",
      "link": "https://www.buser.com.br/onibus/niteroi-rj/cabo-frio-rj?ida=2027-01-04"
@@ -345,7 +282,7 @@
      "fonte": "buser",
      "data": "2027-01-04",
      "hora": "19:20",
-     "preco": 52.9,
+     "preco": 45.9,
      "vagas": null,
      "empresa": "Buser",
      "link": "https://www.buser.com.br/onibus/niteroi-rj/cabo-frio-rj?ida=2027-01-04"
@@ -354,7 +291,7 @@
      "fonte": "buser",
      "data": "2027-01-04",
      "hora": "20:00",
-     "preco": 52.9,
+     "preco": 45.9,
      "vagas": null,
      "empresa": "Buser",
      "link": "https://www.buser.com.br/onibus/niteroi-rj/cabo-frio-rj?ida=2027-01-04"
@@ -363,7 +300,7 @@
      "fonte": "buser",
      "data": "2027-01-05",
      "hora": "07:20",
-     "preco": 89.9,
+     "preco": 88.9,
      "vagas": null,
      "empresa": "Buser",
      "link": "https://www.buser.com.br/onibus/niteroi-rj/cabo-frio-rj?ida=2027-01-05"
@@ -454,7 +391,7 @@
      "data": "2027-01-08",
      "hora": "19:20",
      "preco": 48.9,
-     "vagas": 4,
+     "vagas": 2,
      "empresa": "Buser",
      "link": "https://www.buser.com.br/onibus/niteroi-rj/cabo-frio-rj?ida=2027-01-08"
     },
@@ -579,8 +516,8 @@
      "fonte": "buser",
      "data": "2027-01-12",
      "hora": "20:00",
-     "preco": 34.9,
-     "vagas": 4,
+     "preco": 42.9,
+     "vagas": null,
      "empresa": "Buser",
      "link": "https://www.buser.com.br/onibus/niteroi-rj/cabo-frio-rj?ida=2027-01-12"
     },
@@ -642,7 +579,7 @@
      "fonte": "buser",
      "data": "2027-01-15",
      "hora": "07:20",
-     "preco": 66.9,
+     "preco": 82.9,
      "vagas": 4,
      "empresa": "Buser",
      "link": "https://www.buser.com.br/onibus/niteroi-rj/cabo-frio-rj?ida=2027-01-15"
@@ -651,7 +588,7 @@
      "fonte": "buser",
      "data": "2027-01-15",
      "hora": "10:20",
-     "preco": 66.9,
+     "preco": 82.9,
      "vagas": 4,
      "empresa": "Buser",
      "link": "https://www.buser.com.br/onibus/niteroi-rj/cabo-frio-rj?ida=2027-01-15"
@@ -714,8 +651,8 @@
      "fonte": "buser",
      "data": "2027-01-17",
      "hora": "07:20",
-     "preco": 49.9,
-     "vagas": 4,
+     "preco": 63.9,
+     "vagas": null,
      "empresa": "Buser",
      "link": "https://www.buser.com.br/onibus/niteroi-rj/cabo-frio-rj?ida=2027-01-17"
     },
@@ -790,6 +727,33 @@
      "vagas": 2,
      "empresa": "Buser",
      "link": "https://www.buser.com.br/onibus/niteroi-rj/cabo-frio-rj?ida=2027-01-20"
+    },
+    {
+     "fonte": "buser",
+     "data": "2027-01-21",
+     "hora": "07:20",
+     "preco": 51.9,
+     "vagas": null,
+     "empresa": "Buser",
+     "link": "https://www.buser.com.br/onibus/niteroi-rj/cabo-frio-rj?ida=2027-01-21"
+    },
+    {
+     "fonte": "buser",
+     "data": "2027-01-21",
+     "hora": "10:20",
+     "preco": 51.9,
+     "vagas": null,
+     "empresa": "Buser",
+     "link": "https://www.buser.com.br/onibus/niteroi-rj/cabo-frio-rj?ida=2027-01-21"
+    },
+    {
+     "fonte": "buser",
+     "data": "2027-01-21",
+     "hora": "19:20",
+     "preco": 45.9,
+     "vagas": 2,
+     "empresa": "Buser",
+     "link": "https://www.buser.com.br/onibus/niteroi-rj/cabo-frio-rj?ida=2027-01-21"
     }
    ]
   }
